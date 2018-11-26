@@ -1,1 +1,1 @@
-https://vignette.wikia.nocookie.net/spidermanps4/images/b/b2/Rhino_from_MSM_render.png/revision/latest?cb=20180819195403
+![](https://vignette.wikia.nocookie.net/spidermanps4/images/b/b2/Rhino_from_MSM_render.png/revision/latest?cb=20180819195403)
